@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+@keyframes dot {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@keyframes sparkle {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.25) rotate(15deg); }
+}
+
+.card { animation: fadeUp 0.5s ease; }
+
+.opt-card {
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border-radius: 20px;
+  padding: 20px 14px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+.opt-card:hover { transform: translateY(-3px); }
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  color: white;
+  font-size: 14px;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  display: block;
+}
+.btn:hover { opacity: 0.88; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.ghost-btn {
+  background: transparent;
+  border-radius: 14px;
+  font-size: 13px;
+  font-family: 'Noto Sans KR', sans-serif;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  padding: 10px 14px;
+}
+.ghost-btn:hover { opacity: 0.7; }
+
+.back {
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: 'Noto Sans KR', sans-serif;
+  padding: 0;
+  margin-bottom: 16px;
+  display: block;
+}
+.back:hover { opacity: 0.65; }
+
+textarea:focus, input:focus { outline: none; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: rgba(150,150,180,0.25); border-radius: 4px; }
+
+.msg { animation: fadeUp 0.25s ease; }
+
+.analysis-text {
+  white-space: pre-wrap;
+  line-height: 1.85;
+  font-size: 14px;
+  animation: fadeUp 0.4s ease;
+}
+
+.copy-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+}
